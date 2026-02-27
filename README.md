@@ -43,8 +43,8 @@ npm install
 ### 2. Configure Backend Environment
 Create a `.env` file in the `backend/` directory with the following variables:
 ```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/toothtrack
+PORT=PORT_NUMBER
+MONGODB_URI=your_mongodb_uri
 JWT_SECRET=your_super_secret_jwt_key_here
 ```
 
